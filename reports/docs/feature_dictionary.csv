@@ -1,0 +1,23 @@
+﻿Đặc trưng,Nhóm,Cách tính / Ý nghĩa
+lag_28,Sales History,Doanh số tại t-28
+lag_35,Sales History,Doanh số tại t-35
+lag_56,Sales History,Doanh số tại t-56
+rolling_mean_7,Sales History,Trung bình doanh số từ t-34 đến t-28
+rolling_mean_28,Sales History,Trung bình doanh số từ t-55 đến t-28
+rolling_std_28,Sales History,Độ lệch chuẩn mẫu doanh số từ t-55 đến t-28
+day_of_week,Calendar,"Thứ trong tuần: thứ Hai = 0, Chủ nhật = 6"
+month,Calendar,Tháng của ngày dự báo
+is_weekend,Calendar,1 nếu thứ Bảy hoặc Chủ nhật; ngược lại 0
+event_flag_1,Calendar,"1 nếu có event_name_1, ngược lại 0"
+event_flag_2,Calendar,"1 nếu có event_name_2, ngược lại 0"
+snap,Calendar,Cờ SNAP tương ứng với tiểu bang của cửa hàng
+item_id,Categorical,Mã sản phẩm được mã hóa phân loại
+dept_id,Categorical,Mã department được mã hóa phân loại
+cat_id,Categorical,Mã category được mã hóa phân loại
+store_id,Categorical,Mã cửa hàng được mã hóa phân loại
+state_id,Categorical,Mã tiểu bang được mã hóa phân loại
+price_lag_28,Price,Giá ghi nhận tại ngày t-28
+price_lag_56,Price,Giá ghi nhận tại ngày t-56
+price_change_28_56,Price,(price_lag_28 - price_lag_56) / price_lag_56; NaN nếu không đủ giá hợp lệ
+price_lag_28_missing,Price,"1 nếu price_lag_28 thiếu, ngược lại 0"
+price_lag_56_missing,Price,"1 nếu price_lag_56 thiếu, ngược lại 0"

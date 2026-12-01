@@ -1,0 +1,14 @@
+/Data/
+/data/
+/releases/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.zip
+*.rar
+*.pkl
+*.joblib
