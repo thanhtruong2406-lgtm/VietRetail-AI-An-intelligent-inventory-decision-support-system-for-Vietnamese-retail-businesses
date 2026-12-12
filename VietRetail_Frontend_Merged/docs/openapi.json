@@ -1,0 +1,2677 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "VietRetail AI API Contract",
+    "version": "1.1.0",
+    "description": "Proposed contract for approval; not a running server. Historical replay of research Release V1 or synthetic mock."
+  },
+  "paths": {
+    "/api/v1/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_api_v1_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Health"
+                },
+                "example": {
+                  "status": "ok",
+                  "data_mode": "mock",
+                  "contract_version": "1.1.0"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/overview": {
+      "get": {
+        "summary": "Overview",
+        "operationId": "overview_api_v1_overview_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Overview"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "dataset": "SYNTHETIC_UI_FIXTURE",
+                  "series_count": 1,
+                  "store_count": 1,
+                  "product_count": 1
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/stores": {
+      "get": {
+        "summary": "Stores",
+        "operationId": "stores_api_v1_stores_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StoresResponse"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "stores": [
+                    {
+                      "store_id": "DEMO_STORE_1"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/products": {
+      "get": {
+        "summary": "Products",
+        "operationId": "products_api_v1_products_get",
+        "parameters": [
+          {
+            "name": "store_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Store Id",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductsResponse"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "products": [
+                    {
+                      "store_id": "DEMO_STORE_1",
+                      "item_id": "DEMO_SKU_1",
+                      "cat_id": "DEMO_CATEGORY",
+                      "dept_id": "DEMO_DEPT"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error422"
+                },
+                "example": {
+                  "detail": {
+                    "code": "VALIDATION_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Requested resource or result unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error404"
+                },
+                "example": {
+                  "detail": {
+                    "code": "STORE_NOT_FOUND",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/forecast": {
+      "get": {
+        "summary": "Forecast",
+        "operationId": "forecast_api_v1_forecast_get",
+        "parameters": [
+          {
+            "name": "store_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Store Id",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "item_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Item Id",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Forecast"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "store_id": "DEMO_STORE_1",
+                  "item_id": "DEMO_SKU_1",
+                  "points": [
+                    {
+                      "date": "2016-03-28",
+                      "day_number": 1886,
+                      "actual_sales": 0.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-03-29",
+                      "day_number": 1887,
+                      "actual_sales": 1.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-03-30",
+                      "day_number": 1888,
+                      "actual_sales": 2.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-03-31",
+                      "day_number": 1889,
+                      "actual_sales": 3.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-01",
+                      "day_number": 1890,
+                      "actual_sales": 0.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-02",
+                      "day_number": 1891,
+                      "actual_sales": 1.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-03",
+                      "day_number": 1892,
+                      "actual_sales": 2.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-04",
+                      "day_number": 1893,
+                      "actual_sales": 3.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-05",
+                      "day_number": 1894,
+                      "actual_sales": 0.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-06",
+                      "day_number": 1895,
+                      "actual_sales": 1.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-07",
+                      "day_number": 1896,
+                      "actual_sales": 2.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-08",
+                      "day_number": 1897,
+                      "actual_sales": 3.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-09",
+                      "day_number": 1898,
+                      "actual_sales": 0.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-10",
+                      "day_number": 1899,
+                      "actual_sales": 1.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-11",
+                      "day_number": 1900,
+                      "actual_sales": 2.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-12",
+                      "day_number": 1901,
+                      "actual_sales": 3.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-13",
+                      "day_number": 1902,
+                      "actual_sales": 0.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-14",
+                      "day_number": 1903,
+                      "actual_sales": 1.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-15",
+                      "day_number": 1904,
+                      "actual_sales": 2.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-16",
+                      "day_number": 1905,
+                      "actual_sales": 3.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-17",
+                      "day_number": 1906,
+                      "actual_sales": 0.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-18",
+                      "day_number": 1907,
+                      "actual_sales": 1.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-19",
+                      "day_number": 1908,
+                      "actual_sales": 2.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-20",
+                      "day_number": 1909,
+                      "actual_sales": 3.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-21",
+                      "day_number": 1910,
+                      "actual_sales": 0.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-22",
+                      "day_number": 1911,
+                      "actual_sales": 1.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    },
+                    {
+                      "date": "2016-04-23",
+                      "day_number": 1912,
+                      "actual_sales": 2.0,
+                      "mean28": 2.0,
+                      "lightgbm": 1.5
+                    },
+                    {
+                      "date": "2016-04-24",
+                      "day_number": 1913,
+                      "actual_sales": 3.0,
+                      "mean28": 2.0,
+                      "lightgbm": 2.5
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error422"
+                },
+                "example": {
+                  "detail": {
+                    "code": "VALIDATION_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Requested resource or result unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error404"
+                },
+                "example": {
+                  "detail": {
+                    "code": "STORE_NOT_FOUND",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/models/comparison": {
+      "get": {
+        "summary": "Comparison",
+        "operationId": "comparison_api_v1_models_comparison_get",
+        "parameters": [
+          {
+            "name": "store_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Store Id"
+            }
+          },
+          {
+            "name": "item_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Item Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Comparison"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "scope": "sku",
+                  "store_id": "DEMO_STORE_1",
+                  "item_id": "DEMO_SKU_1",
+                  "metrics": [
+                    {
+                      "model": "Mean28",
+                      "mae": 1.0,
+                      "rmse": 1.224744871391589,
+                      "wape_pct": 66.66666666666667,
+                      "bias": 0.5
+                    },
+                    {
+                      "model": "LightGBM_B_Price",
+                      "mae": 1.0,
+                      "rmse": 1.118033988749895,
+                      "wape_pct": 66.66666666666667,
+                      "bias": 0.5
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error422"
+                },
+                "example": {
+                  "detail": {
+                    "code": "VALIDATION_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Requested resource or result unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error404"
+                },
+                "example": {
+                  "detail": {
+                    "code": "STORE_NOT_FOUND",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/explain/global": {
+      "get": {
+        "summary": "Explain Global",
+        "operationId": "explain_global_api_v1_explain_global_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GlobalExplanation"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "model": "LightGBM_B_Price",
+                  "scope": "all",
+                  "sample_size": 12,
+                  "features": [
+                    {
+                      "feature": "lag_28",
+                      "mean_abs_shap": 0.2,
+                      "mean_signed_shap": -0.1
+                    },
+                    {
+                      "feature": "lag_35",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "lag_56",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "rolling_mean_7",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "rolling_mean_28",
+                      "mean_abs_shap": 0.7,
+                      "mean_signed_shap": 0.3
+                    },
+                    {
+                      "feature": "rolling_std_28",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "day_of_week",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "month",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "is_weekend",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "event_flag_1",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "event_flag_2",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "snap",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "item_id",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "dept_id",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "cat_id",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "store_id",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "state_id",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "price_lag_28",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "price_lag_56",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "price_change_28_56",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "price_lag_28_missing",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    },
+                    {
+                      "feature": "price_lag_56_missing",
+                      "mean_abs_shap": 0.0,
+                      "mean_signed_shap": 0.0
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/explain/local": {
+      "get": {
+        "summary": "Explain Local",
+        "operationId": "explain_local_api_v1_explain_local_get",
+        "parameters": [
+          {
+            "name": "store_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Store Id",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "item_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Item Id",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "date",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "title": "Date"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LocalExplanation"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "model": "LightGBM_B_Price",
+                  "store_id": "DEMO_STORE_1",
+                  "item_id": "DEMO_SKU_1",
+                  "date": "2016-03-28",
+                  "base_value": 1.0,
+                  "raw_prediction": 1.5,
+                  "prediction": 1.5,
+                  "contributions": [
+                    {
+                      "feature": "lag_28",
+                      "input_value": 0,
+                      "shap_value": -0.2
+                    },
+                    {
+                      "feature": "lag_35",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "lag_56",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "rolling_mean_7",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "rolling_mean_28",
+                      "input_value": 0,
+                      "shap_value": 0.7
+                    },
+                    {
+                      "feature": "rolling_std_28",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "day_of_week",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "month",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "is_weekend",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "event_flag_1",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "event_flag_2",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "snap",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "item_id",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "dept_id",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "cat_id",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "store_id",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "state_id",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "price_lag_28",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "price_lag_56",
+                      "input_value": null,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "price_change_28_56",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "price_lag_28_missing",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    },
+                    {
+                      "feature": "price_lag_56_missing",
+                      "input_value": 0,
+                      "shap_value": 0.0
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error422"
+                },
+                "example": {
+                  "detail": {
+                    "code": "VALIDATION_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Requested resource or result unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error404"
+                },
+                "example": {
+                  "detail": {
+                    "code": "STORE_NOT_FOUND",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/inventory/scenarios": {
+      "get": {
+        "summary": "Scenarios",
+        "operationId": "scenarios_api_v1_inventory_scenarios_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Scenarios"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "scenarios": [
+                    {
+                      "scenario_id": "Base",
+                      "lead_time": 7,
+                      "safety_days": 2,
+                      "holding_cost": 0.1,
+                      "shortage_cost": 5
+                    },
+                    {
+                      "scenario_id": "Lead_0",
+                      "lead_time": 0,
+                      "safety_days": 2,
+                      "holding_cost": 0.1,
+                      "shortage_cost": 5
+                    },
+                    {
+                      "scenario_id": "Lead_14",
+                      "lead_time": 14,
+                      "safety_days": 2,
+                      "holding_cost": 0.1,
+                      "shortage_cost": 5
+                    },
+                    {
+                      "scenario_id": "Safety_0",
+                      "lead_time": 7,
+                      "safety_days": 0,
+                      "holding_cost": 0.1,
+                      "shortage_cost": 5
+                    },
+                    {
+                      "scenario_id": "Safety_4",
+                      "lead_time": 7,
+                      "safety_days": 4,
+                      "holding_cost": 0.1,
+                      "shortage_cost": 5
+                    },
+                    {
+                      "scenario_id": "Penalty_2",
+                      "lead_time": 7,
+                      "safety_days": 2,
+                      "holding_cost": 0.1,
+                      "shortage_cost": 2
+                    },
+                    {
+                      "scenario_id": "Penalty_10",
+                      "lead_time": 7,
+                      "safety_days": 2,
+                      "holding_cost": 0.1,
+                      "shortage_cost": 10
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/inventory/simulate": {
+      "post": {
+        "summary": "Simulate",
+        "operationId": "simulate_api_v1_inventory_simulate_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SimRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Simulation"
+                },
+                "example": {
+                  "data_mode": "mock",
+                  "research_release": "vietretail_research_v1_20261202",
+                  "origin": 1885,
+                  "horizon": 28,
+                  "start_date": "2016-03-28",
+                  "end_date": "2016-04-24",
+                  "store_id": "DEMO_STORE_1",
+                  "item_id": "DEMO_SKU_1",
+                  "parameters": {
+                    "scenario_id": "Base",
+                    "lead_time": 7,
+                    "safety_days": 2,
+                    "holding_cost": 0.1,
+                    "shortage_cost": 5
+                  },
+                  "cost_unit": "assumed_cost_unit",
+                  "policy": "single_order",
+                  "results": [
+                    {
+                      "model": "Mean28",
+                      "initial_inventory": 14,
+                      "order_qty": 46,
+                      "demand_proxy": 42.0,
+                      "fulfilled": 42.0,
+                      "unmet": 0.0,
+                      "end_stock": 18.0,
+                      "stockout_days": 0,
+                      "fill_rate_pct": 100.0,
+                      "holding_cost_total": 78.4,
+                      "shortage_cost_total": 0.0,
+                      "total_cost": 78.4
+                    },
+                    {
+                      "model": "LightGBM_B_Price",
+                      "initial_inventory": 14,
+                      "order_qty": 46,
+                      "demand_proxy": 42.0,
+                      "fulfilled": 42.0,
+                      "unmet": 0.0,
+                      "end_stock": 18.0,
+                      "stockout_days": 0,
+                      "fill_rate_pct": 100.0,
+                      "holding_cost_total": 78.4,
+                      "shortage_cost_total": 0.0,
+                      "total_cost": 78.4
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error422"
+                },
+                "example": {
+                  "detail": {
+                    "code": "VALIDATION_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error500"
+                },
+                "example": {
+                  "detail": {
+                    "code": "INTERNAL_ERROR",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error503"
+                },
+                "example": {
+                  "detail": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Requested resource or result unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error404"
+                },
+                "example": {
+                  "detail": {
+                    "code": "STORE_NOT_FOUND",
+                    "message": "Synthetic example; not an actual server response."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Comparison": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "all",
+              "store",
+              "sku"
+            ],
+            "title": "Scope"
+          },
+          "store_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Store Id"
+          },
+          "item_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Item Id"
+          },
+          "metrics": {
+            "items": {
+              "$ref": "#/components/schemas/Metric"
+            },
+            "type": "array",
+            "title": "Metrics",
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "scope",
+          "store_id",
+          "item_id",
+          "metrics"
+        ],
+        "title": "Comparison",
+        "additionalProperties": false
+      },
+      "Contribution": {
+        "properties": {
+          "feature": {
+            "type": "string",
+            "enum": [
+              "lag_28",
+              "lag_35",
+              "lag_56",
+              "rolling_mean_7",
+              "rolling_mean_28",
+              "rolling_std_28",
+              "day_of_week",
+              "month",
+              "is_weekend",
+              "event_flag_1",
+              "event_flag_2",
+              "snap",
+              "item_id",
+              "dept_id",
+              "cat_id",
+              "store_id",
+              "state_id",
+              "price_lag_28",
+              "price_lag_56",
+              "price_change_28_56",
+              "price_lag_28_missing",
+              "price_lag_56_missing"
+            ]
+          },
+          "input_value": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Input Value"
+          },
+          "shap_value": {
+            "type": "number",
+            "title": "Shap Value"
+          }
+        },
+        "type": "object",
+        "required": [
+          "feature",
+          "input_value",
+          "shap_value"
+        ],
+        "title": "Contribution",
+        "additionalProperties": false
+      },
+      "Forecast": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "store_id": {
+            "type": "string",
+            "title": "Store Id",
+            "minLength": 1
+          },
+          "item_id": {
+            "type": "string",
+            "title": "Item Id",
+            "minLength": 1
+          },
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/Point"
+            },
+            "type": "array",
+            "title": "Points",
+            "minItems": 28,
+            "maxItems": 28
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "store_id",
+          "item_id",
+          "points"
+        ],
+        "title": "Forecast",
+        "additionalProperties": false
+      },
+      "GlobalExplanation": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "model": {
+            "type": "string",
+            "const": "LightGBM_B_Price"
+          },
+          "scope": {
+            "type": "string",
+            "const": "all",
+            "title": "Scope"
+          },
+          "sample_size": {
+            "type": "integer",
+            "title": "Sample Size",
+            "minimum": 0
+          },
+          "features": {
+            "items": {
+              "$ref": "#/components/schemas/GlobalFeature"
+            },
+            "type": "array",
+            "title": "Features",
+            "minItems": 22,
+            "maxItems": 22
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "model",
+          "scope",
+          "sample_size",
+          "features"
+        ],
+        "title": "GlobalExplanation",
+        "additionalProperties": false
+      },
+      "GlobalFeature": {
+        "properties": {
+          "feature": {
+            "type": "string",
+            "enum": [
+              "lag_28",
+              "lag_35",
+              "lag_56",
+              "rolling_mean_7",
+              "rolling_mean_28",
+              "rolling_std_28",
+              "day_of_week",
+              "month",
+              "is_weekend",
+              "event_flag_1",
+              "event_flag_2",
+              "snap",
+              "item_id",
+              "dept_id",
+              "cat_id",
+              "store_id",
+              "state_id",
+              "price_lag_28",
+              "price_lag_56",
+              "price_change_28_56",
+              "price_lag_28_missing",
+              "price_lag_56_missing"
+            ]
+          },
+          "mean_abs_shap": {
+            "type": "number",
+            "title": "Mean Abs Shap",
+            "minimum": 0
+          },
+          "mean_signed_shap": {
+            "type": "number"
+          }
+        },
+        "type": "object",
+        "required": [
+          "feature",
+          "mean_abs_shap",
+          "mean_signed_shap"
+        ],
+        "title": "GlobalFeature",
+        "additionalProperties": false
+      },
+      "LocalExplanation": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "model": {
+            "type": "string",
+            "const": "LightGBM_B_Price"
+          },
+          "store_id": {
+            "type": "string",
+            "title": "Store Id",
+            "minLength": 1
+          },
+          "item_id": {
+            "type": "string",
+            "title": "Item Id",
+            "minLength": 1
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "base_value": {
+            "type": "number",
+            "title": "Base Value"
+          },
+          "raw_prediction": {
+            "type": "number",
+            "title": "Raw Prediction"
+          },
+          "prediction": {
+            "type": "number",
+            "title": "Prediction",
+            "minimum": 0
+          },
+          "contributions": {
+            "items": {
+              "$ref": "#/components/schemas/Contribution"
+            },
+            "type": "array",
+            "title": "Contributions",
+            "minItems": 22,
+            "maxItems": 22
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "model",
+          "store_id",
+          "item_id",
+          "date",
+          "base_value",
+          "raw_prediction",
+          "prediction",
+          "contributions"
+        ],
+        "title": "LocalExplanation",
+        "additionalProperties": false
+      },
+      "Metric": {
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "Mean28",
+              "LightGBM_B_Price"
+            ],
+            "title": "Model"
+          },
+          "mae": {
+            "type": "number",
+            "title": "Mae",
+            "minimum": 0
+          },
+          "rmse": {
+            "type": "number",
+            "title": "Rmse",
+            "minimum": 0
+          },
+          "wape_pct": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Wape Pct"
+          },
+          "bias": {
+            "type": "number",
+            "title": "Bias"
+          }
+        },
+        "type": "object",
+        "required": [
+          "model",
+          "mae",
+          "rmse",
+          "wape_pct",
+          "bias"
+        ],
+        "title": "Metric",
+        "additionalProperties": false
+      },
+      "Overview": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "dataset": {
+            "type": "string",
+            "title": "Dataset"
+          },
+          "series_count": {
+            "type": "integer",
+            "title": "Series Count",
+            "minimum": 0
+          },
+          "store_count": {
+            "type": "integer",
+            "title": "Store Count",
+            "minimum": 0
+          },
+          "product_count": {
+            "type": "integer",
+            "title": "Product Count",
+            "minimum": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "dataset",
+          "series_count",
+          "store_count",
+          "product_count"
+        ],
+        "title": "Overview",
+        "additionalProperties": false
+      },
+      "Point": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "day_number": {
+            "type": "integer",
+            "title": "Day Number",
+            "minimum": 1886,
+            "maximum": 1913
+          },
+          "actual_sales": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Actual Sales"
+          },
+          "mean28": {
+            "type": "number",
+            "title": "Mean28",
+            "minimum": 0
+          },
+          "lightgbm": {
+            "type": "number",
+            "title": "Lightgbm",
+            "minimum": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "day_number",
+          "actual_sales",
+          "mean28",
+          "lightgbm"
+        ],
+        "title": "Point",
+        "additionalProperties": false
+      },
+      "Product": {
+        "properties": {
+          "item_id": {
+            "type": "string",
+            "title": "Item Id",
+            "minLength": 1
+          },
+          "store_id": {
+            "type": "string",
+            "title": "Store Id",
+            "minLength": 1
+          },
+          "cat_id": {
+            "type": "string",
+            "title": "Cat Id"
+          },
+          "dept_id": {
+            "type": "string",
+            "title": "Dept Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item_id",
+          "store_id",
+          "cat_id",
+          "dept_id"
+        ],
+        "title": "Product",
+        "additionalProperties": false
+      },
+      "ProductsResponse": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "products": {
+            "items": {
+              "$ref": "#/components/schemas/Product"
+            },
+            "type": "array",
+            "title": "Products"
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "products"
+        ],
+        "title": "ProductsResponse",
+        "additionalProperties": false
+      },
+      "ScenarioParams": {
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "enum": [
+              "Base",
+              "Lead_0",
+              "Lead_14",
+              "Safety_0",
+              "Safety_4",
+              "Penalty_2",
+              "Penalty_10"
+            ],
+            "title": "Scenario Id"
+          },
+          "lead_time": {
+            "type": "integer",
+            "title": "Lead Time",
+            "minimum": 0,
+            "maximum": 27
+          },
+          "safety_days": {
+            "type": "integer",
+            "title": "Safety Days",
+            "minimum": 0
+          },
+          "holding_cost": {
+            "type": "number",
+            "title": "Holding Cost",
+            "minimum": 0
+          },
+          "shortage_cost": {
+            "type": "number",
+            "title": "Shortage Cost",
+            "minimum": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "lead_time",
+          "safety_days",
+          "holding_cost",
+          "shortage_cost"
+        ],
+        "title": "ScenarioParams",
+        "additionalProperties": false
+      },
+      "Scenarios": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "scenarios": {
+            "items": {
+              "$ref": "#/components/schemas/ScenarioParams"
+            },
+            "type": "array",
+            "title": "Scenarios",
+            "minItems": 7,
+            "maxItems": 7
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "scenarios"
+        ],
+        "title": "Scenarios",
+        "additionalProperties": false
+      },
+      "SimRequest": {
+        "properties": {
+          "store_id": {
+            "type": "string",
+            "title": "Store Id",
+            "minLength": 1
+          },
+          "item_id": {
+            "type": "string",
+            "title": "Item Id",
+            "minLength": 1
+          },
+          "scenario_id": {
+            "type": "string",
+            "enum": [
+              "Base",
+              "Lead_0",
+              "Lead_14",
+              "Safety_0",
+              "Safety_4",
+              "Penalty_2",
+              "Penalty_10"
+            ],
+            "title": "Scenario Id",
+            "default": "Base"
+          }
+        },
+        "type": "object",
+        "required": [
+          "store_id",
+          "item_id"
+        ],
+        "title": "SimRequest",
+        "additionalProperties": false
+      },
+      "SimResult": {
+        "properties": {
+          "model": {
+            "type": "string",
+            "enum": [
+              "Mean28",
+              "LightGBM_B_Price"
+            ],
+            "title": "Model"
+          },
+          "initial_inventory": {
+            "type": "integer",
+            "title": "Initial Inventory",
+            "minimum": 0
+          },
+          "order_qty": {
+            "type": "integer",
+            "title": "Order Qty",
+            "minimum": 0
+          },
+          "demand_proxy": {
+            "type": "number",
+            "title": "Demand Proxy",
+            "minimum": 0
+          },
+          "fulfilled": {
+            "type": "number",
+            "title": "Fulfilled",
+            "minimum": 0
+          },
+          "unmet": {
+            "type": "number",
+            "title": "Unmet",
+            "minimum": 0
+          },
+          "end_stock": {
+            "type": "number",
+            "title": "End Stock",
+            "minimum": 0
+          },
+          "stockout_days": {
+            "type": "integer",
+            "title": "Stockout Days",
+            "minimum": 0,
+            "maximum": 28
+          },
+          "fill_rate_pct": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fill Rate Pct"
+          },
+          "holding_cost_total": {
+            "type": "number",
+            "title": "Holding Cost Total",
+            "minimum": 0
+          },
+          "shortage_cost_total": {
+            "type": "number",
+            "title": "Shortage Cost Total",
+            "minimum": 0
+          },
+          "total_cost": {
+            "type": "number",
+            "title": "Total Cost",
+            "minimum": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "model",
+          "initial_inventory",
+          "order_qty",
+          "demand_proxy",
+          "fulfilled",
+          "unmet",
+          "end_stock",
+          "stockout_days",
+          "fill_rate_pct",
+          "holding_cost_total",
+          "shortage_cost_total",
+          "total_cost"
+        ],
+        "title": "SimResult",
+        "additionalProperties": false
+      },
+      "Simulation": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "store_id": {
+            "type": "string",
+            "title": "Store Id",
+            "minLength": 1
+          },
+          "item_id": {
+            "type": "string",
+            "title": "Item Id",
+            "minLength": 1
+          },
+          "parameters": {
+            "$ref": "#/components/schemas/ScenarioParams"
+          },
+          "cost_unit": {
+            "type": "string",
+            "const": "assumed_cost_unit",
+            "title": "Cost Unit"
+          },
+          "policy": {
+            "type": "string",
+            "const": "single_order",
+            "title": "Policy"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/SimResult"
+            },
+            "type": "array",
+            "title": "Results",
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "store_id",
+          "item_id",
+          "parameters",
+          "cost_unit",
+          "policy",
+          "results"
+        ],
+        "title": "Simulation",
+        "additionalProperties": false
+      },
+      "Store": {
+        "properties": {
+          "store_id": {
+            "type": "string",
+            "title": "Store Id",
+            "minLength": 1
+          }
+        },
+        "type": "object",
+        "required": [
+          "store_id"
+        ],
+        "title": "Store",
+        "additionalProperties": false
+      },
+      "StoresResponse": {
+        "properties": {
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ],
+            "title": "Data Mode"
+          },
+          "research_release": {
+            "type": "string",
+            "title": "Research Release",
+            "const": "vietretail_research_v1_20261202"
+          },
+          "origin": {
+            "type": "integer",
+            "title": "Origin",
+            "const": 1885
+          },
+          "horizon": {
+            "type": "integer",
+            "title": "Horizon",
+            "const": 28
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date",
+            "const": "2016-03-28"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date",
+            "const": "2016-04-24"
+          },
+          "stores": {
+            "items": {
+              "$ref": "#/components/schemas/Store"
+            },
+            "type": "array",
+            "title": "Stores"
+          }
+        },
+        "type": "object",
+        "required": [
+          "data_mode",
+          "research_release",
+          "origin",
+          "horizon",
+          "start_date",
+          "end_date",
+          "stores"
+        ],
+        "title": "StoresResponse",
+        "additionalProperties": false
+      },
+      "Health": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "status",
+          "data_mode",
+          "contract_version"
+        ],
+        "properties": {
+          "status": {
+            "type": "string",
+            "const": "ok"
+          },
+          "data_mode": {
+            "type": "string",
+            "enum": [
+              "mock",
+              "historical_replay"
+            ]
+          },
+          "contract_version": {
+            "type": "string",
+            "const": "1.1.0"
+          }
+        }
+      },
+      "Error404": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "detail"
+        ],
+        "properties": {
+          "detail": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "STORE_NOT_FOUND",
+                  "SKU_NOT_FOUND",
+                  "DATE_NOT_SUPPORTED",
+                  "EXPLANATION_UNAVAILABLE",
+                  "DATA_UNAVAILABLE"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      },
+      "Error422": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "detail"
+        ],
+        "properties": {
+          "detail": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "VALIDATION_ERROR",
+                  "INVALID_SCOPE"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      },
+      "Error500": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "detail"
+        ],
+        "properties": {
+          "detail": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "INTERNAL_ERROR"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      },
+      "Error503": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "detail"
+        ],
+        "properties": {
+          "detail": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "SERVICE_UNAVAILABLE"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8000"
+    }
+  ]
+}

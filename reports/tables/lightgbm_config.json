@@ -1,0 +1,25 @@
+{
+    "random_state": 2026,
+    "horizon": 28,
+    "train_window": 168,
+    "train_stride": 3,
+    "folds": [
+        [
+            "Backtest 1",
+            1829
+        ],
+        [
+            "Backtest 2",
+            1857
+        ]
+    ],
+    "n_series": 30490,
+    "feature_count": 17,
+    "n_estimators": 180,
+    "learning_rate": 0.06,
+    "num_leaves": 31,
+    "min_child_samples": 80,
+    "reg_lambda": 1.0,
+    "lightgbm_version": "4.6.0",
+    "final_test_used": false
+}

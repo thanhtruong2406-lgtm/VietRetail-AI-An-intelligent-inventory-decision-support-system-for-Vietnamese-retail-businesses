@@ -1,0 +1,29 @@
+﻿# Python environments
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Raw research datasets
+Data/raw/
+**/Data/raw/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

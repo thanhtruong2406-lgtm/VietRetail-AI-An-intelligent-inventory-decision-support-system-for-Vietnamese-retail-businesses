@@ -1,0 +1,9 @@
+﻿Hạng mục,Trạng thái
+Môi trường Python và thư viện,PASS
+SHA-256 dữ liệu gốc,PASS
+Baseline_41,PASS
+LightGBM_42,PASS
+Ablation_43,PASS
+FinalTest_44,PASS
+SHAP_45,PASS
+Inventory_5,PASS

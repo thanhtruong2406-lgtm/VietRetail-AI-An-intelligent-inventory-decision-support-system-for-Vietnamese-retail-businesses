@@ -1,0 +1,1008 @@
+{
+  "warning": "SYNTHETIC UI EXAMPLES ONLY",
+  "responses": {
+    "/health": {
+      "status": "ok",
+      "data_mode": "mock",
+      "contract_version": "1.1.0"
+    },
+    "/overview": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "dataset": "SYNTHETIC_UI_FIXTURE",
+      "series_count": 1,
+      "store_count": 1,
+      "product_count": 1
+    },
+    "/stores": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "stores": [
+        {
+          "store_id": "DEMO_STORE_1"
+        }
+      ]
+    },
+    "/products": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "products": [
+        {
+          "store_id": "DEMO_STORE_1",
+          "item_id": "DEMO_SKU_1",
+          "cat_id": "DEMO_CATEGORY",
+          "dept_id": "DEMO_DEPT"
+        }
+      ]
+    },
+    "/forecast": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "store_id": "DEMO_STORE_1",
+      "item_id": "DEMO_SKU_1",
+      "points": [
+        {
+          "date": "2016-03-28",
+          "day_number": 1886,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-03-29",
+          "day_number": 1887,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-03-30",
+          "day_number": 1888,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-03-31",
+          "day_number": 1889,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-01",
+          "day_number": 1890,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-02",
+          "day_number": 1891,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-03",
+          "day_number": 1892,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-04",
+          "day_number": 1893,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-05",
+          "day_number": 1894,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-06",
+          "day_number": 1895,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-07",
+          "day_number": 1896,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-08",
+          "day_number": 1897,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-09",
+          "day_number": 1898,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-10",
+          "day_number": 1899,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-11",
+          "day_number": 1900,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-12",
+          "day_number": 1901,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-13",
+          "day_number": 1902,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-14",
+          "day_number": 1903,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-15",
+          "day_number": 1904,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-16",
+          "day_number": 1905,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-17",
+          "day_number": 1906,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-18",
+          "day_number": 1907,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-19",
+          "day_number": 1908,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-20",
+          "day_number": 1909,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-21",
+          "day_number": 1910,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-22",
+          "day_number": 1911,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-23",
+          "day_number": 1912,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-24",
+          "day_number": 1913,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        }
+      ]
+    },
+    "/models/comparison": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "scope": "sku",
+      "store_id": "DEMO_STORE_1",
+      "item_id": "DEMO_SKU_1",
+      "metrics": [
+        {
+          "model": "Mean28",
+          "mae": 1.0,
+          "rmse": 1.224744871391589,
+          "wape_pct": 66.66666666666667,
+          "bias": 0.5
+        },
+        {
+          "model": "LightGBM_B_Price",
+          "mae": 1.0,
+          "rmse": 1.118033988749895,
+          "wape_pct": 66.66666666666667,
+          "bias": 0.5
+        }
+      ]
+    },
+    "/explain/global": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "model": "LightGBM_B_Price",
+      "scope": "all",
+      "sample_size": 12,
+      "features": [
+        {
+          "feature": "lag_28",
+          "mean_abs_shap": 0.2,
+          "mean_signed_shap": -0.1
+        },
+        {
+          "feature": "lag_35",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "lag_56",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "rolling_mean_7",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "rolling_mean_28",
+          "mean_abs_shap": 0.7,
+          "mean_signed_shap": 0.3
+        },
+        {
+          "feature": "rolling_std_28",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "day_of_week",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "month",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "is_weekend",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "event_flag_1",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "event_flag_2",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "snap",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "item_id",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "dept_id",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "cat_id",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "store_id",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "state_id",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "price_lag_28",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "price_lag_56",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "price_change_28_56",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "price_lag_28_missing",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        },
+        {
+          "feature": "price_lag_56_missing",
+          "mean_abs_shap": 0.0,
+          "mean_signed_shap": 0.0
+        }
+      ]
+    },
+    "/explain/local": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "model": "LightGBM_B_Price",
+      "store_id": "DEMO_STORE_1",
+      "item_id": "DEMO_SKU_1",
+      "date": "2016-03-28",
+      "base_value": 1.0,
+      "raw_prediction": 1.5,
+      "prediction": 1.5,
+      "contributions": [
+        {
+          "feature": "lag_28",
+          "input_value": 0,
+          "shap_value": -0.2
+        },
+        {
+          "feature": "lag_35",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "lag_56",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "rolling_mean_7",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "rolling_mean_28",
+          "input_value": 0,
+          "shap_value": 0.7
+        },
+        {
+          "feature": "rolling_std_28",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "day_of_week",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "month",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "is_weekend",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "event_flag_1",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "event_flag_2",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "snap",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "item_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "dept_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "cat_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "store_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "state_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_lag_28",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_lag_56",
+          "input_value": null,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_change_28_56",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_lag_28_missing",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_lag_56_missing",
+          "input_value": 0,
+          "shap_value": 0.0
+        }
+      ]
+    },
+    "/inventory/scenarios": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "scenarios": [
+        {
+          "scenario_id": "Base",
+          "lead_time": 7,
+          "safety_days": 2,
+          "holding_cost": 0.1,
+          "shortage_cost": 5
+        },
+        {
+          "scenario_id": "Lead_0",
+          "lead_time": 0,
+          "safety_days": 2,
+          "holding_cost": 0.1,
+          "shortage_cost": 5
+        },
+        {
+          "scenario_id": "Lead_14",
+          "lead_time": 14,
+          "safety_days": 2,
+          "holding_cost": 0.1,
+          "shortage_cost": 5
+        },
+        {
+          "scenario_id": "Safety_0",
+          "lead_time": 7,
+          "safety_days": 0,
+          "holding_cost": 0.1,
+          "shortage_cost": 5
+        },
+        {
+          "scenario_id": "Safety_4",
+          "lead_time": 7,
+          "safety_days": 4,
+          "holding_cost": 0.1,
+          "shortage_cost": 5
+        },
+        {
+          "scenario_id": "Penalty_2",
+          "lead_time": 7,
+          "safety_days": 2,
+          "holding_cost": 0.1,
+          "shortage_cost": 2
+        },
+        {
+          "scenario_id": "Penalty_10",
+          "lead_time": 7,
+          "safety_days": 2,
+          "holding_cost": 0.1,
+          "shortage_cost": 10
+        }
+      ]
+    },
+    "/inventory/simulate": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "store_id": "DEMO_STORE_1",
+      "item_id": "DEMO_SKU_1",
+      "parameters": {
+        "scenario_id": "Base",
+        "lead_time": 7,
+        "safety_days": 2,
+        "holding_cost": 0.1,
+        "shortage_cost": 5
+      },
+      "cost_unit": "assumed_cost_unit",
+      "policy": "single_order",
+      "results": [
+        {
+          "model": "Mean28",
+          "initial_inventory": 14,
+          "order_qty": 46,
+          "demand_proxy": 42.0,
+          "fulfilled": 42.0,
+          "unmet": 0.0,
+          "end_stock": 18.0,
+          "stockout_days": 0,
+          "fill_rate_pct": 100.0,
+          "holding_cost_total": 78.4,
+          "shortage_cost_total": 0.0,
+          "total_cost": 78.4
+        },
+        {
+          "model": "LightGBM_B_Price",
+          "initial_inventory": 14,
+          "order_qty": 46,
+          "demand_proxy": 42.0,
+          "fulfilled": 42.0,
+          "unmet": 0.0,
+          "end_stock": 18.0,
+          "stockout_days": 0,
+          "fill_rate_pct": 100.0,
+          "holding_cost_total": 78.4,
+          "shortage_cost_total": 0.0,
+          "total_cost": 78.4
+        }
+      ]
+    }
+  },
+  "schema_edge_examples": {
+    "forecast_missing_actual": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "store_id": "DEMO_STORE_1",
+      "item_id": "DEMO_SKU_1",
+      "points": [
+        {
+          "date": "2016-03-28",
+          "day_number": 1886,
+          "actual_sales": null,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-03-29",
+          "day_number": 1887,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-03-30",
+          "day_number": 1888,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-03-31",
+          "day_number": 1889,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-01",
+          "day_number": 1890,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-02",
+          "day_number": 1891,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-03",
+          "day_number": 1892,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-04",
+          "day_number": 1893,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-05",
+          "day_number": 1894,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-06",
+          "day_number": 1895,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-07",
+          "day_number": 1896,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-08",
+          "day_number": 1897,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-09",
+          "day_number": 1898,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-10",
+          "day_number": 1899,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-11",
+          "day_number": 1900,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-12",
+          "day_number": 1901,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-13",
+          "day_number": 1902,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-14",
+          "day_number": 1903,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-15",
+          "day_number": 1904,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-16",
+          "day_number": 1905,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-17",
+          "day_number": 1906,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-18",
+          "day_number": 1907,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-19",
+          "day_number": 1908,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-20",
+          "day_number": 1909,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-21",
+          "day_number": 1910,
+          "actual_sales": 0.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-22",
+          "day_number": 1911,
+          "actual_sales": 1.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        },
+        {
+          "date": "2016-04-23",
+          "day_number": 1912,
+          "actual_sales": 2.0,
+          "mean28": 2.0,
+          "lightgbm": 1.5
+        },
+        {
+          "date": "2016-04-24",
+          "day_number": 1913,
+          "actual_sales": 3.0,
+          "mean28": 2.0,
+          "lightgbm": 2.5
+        }
+      ]
+    },
+    "comparison_null_wape": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "scope": "sku",
+      "store_id": "DEMO_STORE_1",
+      "item_id": "DEMO_SKU_1",
+      "metrics": [
+        {
+          "model": "Mean28",
+          "mae": 1.0,
+          "rmse": 1.224744871391589,
+          "wape_pct": null,
+          "bias": 0.5
+        },
+        {
+          "model": "LightGBM_B_Price",
+          "mae": 1.0,
+          "rmse": 1.118033988749895,
+          "wape_pct": 66.66666666666667,
+          "bias": 0.5
+        }
+      ]
+    },
+    "local_negative_raw": {
+      "data_mode": "mock",
+      "research_release": "vietretail_research_v1_20261202",
+      "origin": 1885,
+      "horizon": 28,
+      "start_date": "2016-03-28",
+      "end_date": "2016-04-24",
+      "model": "LightGBM_B_Price",
+      "store_id": "DEMO_STORE_1",
+      "item_id": "DEMO_SKU_1",
+      "date": "2016-03-28",
+      "base_value": -1.0,
+      "raw_prediction": -0.5,
+      "prediction": 0.0,
+      "contributions": [
+        {
+          "feature": "lag_28",
+          "input_value": 0,
+          "shap_value": -0.2
+        },
+        {
+          "feature": "lag_35",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "lag_56",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "rolling_mean_7",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "rolling_mean_28",
+          "input_value": 0,
+          "shap_value": 0.7
+        },
+        {
+          "feature": "rolling_std_28",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "day_of_week",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "month",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "is_weekend",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "event_flag_1",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "event_flag_2",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "snap",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "item_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "dept_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "cat_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "store_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "state_id",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_lag_28",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_lag_56",
+          "input_value": null,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_change_28_56",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_lag_28_missing",
+          "input_value": 0,
+          "shap_value": 0.0
+        },
+        {
+          "feature": "price_lag_56_missing",
+          "input_value": 0,
+          "shap_value": 0.0
+        }
+      ]
+    }
+  }
+}

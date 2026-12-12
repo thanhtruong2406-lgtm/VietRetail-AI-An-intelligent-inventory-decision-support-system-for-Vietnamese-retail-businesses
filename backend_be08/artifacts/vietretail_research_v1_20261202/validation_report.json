@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "notebook_sha256_match": true,
+  "lightgbm_version": "4.6.0",
+  "booster_features": 22,
+  "booster_trees": 180,
+  "series_count": 30490,
+  "store_count": 10,
+  "products_per_store": 3049,
+  "forecast_rows_per_model": 853720,
+  "feature_rows": 853720,
+  "feature_count": 22,
+  "overall_metrics_reference": {
+    "status": "PASS",
+    "rows": 2
+  },
+  "store_metrics_reference": {
+    "status": "PASS",
+    "rows": 20
+  },
+  "inventory_reference": {
+    "status": "PASS",
+    "rows": 14
+  },
+  "prediction_method": "Booster.predict only; no fit/train",
+  "actuals_read_after_prediction": true,
+  "metric_tolerance": {
+    "rtol": 1e-08,
+    "atol": 1e-08
+  }
+}

@@ -1,0 +1,16 @@
+﻿Phép kiểm tra,Trạng thái,Ghi chú
+Mean28 ở 4.1 và 4.2 khớp nhau,PASS,Cùng Backtest phải có cùng WAPE
+LightGBM A ở 4.2 và 4.3 khớp nhau,PASS,Không được thay đổi kết quả mô hình đối chứng
+Baseline được chọn nhất quán,PASS,
+Cấu hình LightGBM được chọn nhất quán,PASS,
+Final Test đúng 30.490 x 28,PASS,
+Dự báo Mean28 đúng kích thước,PASS,
+Dự báo LightGBM đúng kích thước,PASS,
+Final Mean28 chỉ dùng lịch sử,PASS,
+Dự báo Final hữu hạn và không âm,PASS,
+Final Test giữ đúng cấu hình LightGBM B,PASS,
+SHAP tái tạo dự báo gốc LightGBM,PASS,
+Mô phỏng bảo toàn nhu cầu,PASS,
+Mô phỏng đủ 2 mô hình x 7 kịch bản,PASS,
+Fill Rate trong khoảng 0-100%,PASS,
+WAPE Chương 6 khớp với Final Test,PASS,

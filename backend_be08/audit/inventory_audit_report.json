@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-12-12T03:45:16.095386+00:00",
+  "research_release": "vietretail_research_v1_20261202",
+  "series_count": 30490,
+  "horizon": 28,
+  "scenario_count": 7,
+  "model_count": 2,
+  "aggregated_rows": 14,
+  "tolerance": {
+    "rtol": 1e-08,
+    "atol": 1e-08
+  },
+  "reference_source_sha256": "99b946c797f7502e1188b96ba10188be7e1bbf425c4769dc0d892dc0d4e287b0",
+  "checks": [
+    "parquet-hashes",
+    "store-sku-join",
+    "all-28-days",
+    "per-sku-stock-conservation",
+    "per-sku-demand-conservation",
+    "all-metrics-versus-release-reference",
+    "all-metrics-versus-original-notebook-reference"
+  ],
+  "training_performed": false
+}

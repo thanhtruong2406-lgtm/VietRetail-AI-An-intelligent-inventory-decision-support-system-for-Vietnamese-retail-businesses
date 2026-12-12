@@ -1,0 +1,10 @@
+﻿Giai đoạn,Biến kiểm tra,Trạng thái
+Chương 2 - Data Quality,technical_pass,PASS
+Chương 3 - Pipeline mẫu,chapter3_sample_pass,PASS
+4.1 - Baseline,baseline_pass_41,PASS
+4.2 - LightGBM,pass_42,PASS
+4.3 - Feature Ablation,pass_43,PASS
+4.4 - Final Test,pass_44,PASS
+4.5 - SHAP,pass_45,PASS
+Chương 5 - Inventory,pass_5,PASS
+Chương 6 - Research Synthesis,pass_6,PASS

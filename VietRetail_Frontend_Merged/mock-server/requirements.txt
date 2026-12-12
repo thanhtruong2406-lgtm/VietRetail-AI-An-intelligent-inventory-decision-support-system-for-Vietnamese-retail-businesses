@@ -1,0 +1,4 @@
+fastapi==0.128.2
+uvicorn==0.48.0
+pydantic==2.13.5
+jsonschema==4.26.0

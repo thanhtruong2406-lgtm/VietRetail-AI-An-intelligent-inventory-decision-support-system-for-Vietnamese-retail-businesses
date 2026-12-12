@@ -1,0 +1,14 @@
+# Development-only files (merge with existing repo .gitignore, do not overwrite)
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.local
+.env.*.local
+*.log
+package.before-security.json
+package-lock.before-security.json
+Data/raw/

@@ -1,0 +1,37 @@
+Local Uvicorn HTTP smoke test (temporary loopback port)
+GET /api/v1/health: 200
+GET /api/v1/overview: 200
+GET /api/v1/stores: 200
+GET /api/v1/products: 200
+GET /api/v1/forecast: 200
+GET /api/v1/models/comparison: 200
+GET /api/v1/explain/global: 200
+GET /api/v1/explain/local: 200
+GET /api/v1/inventory/scenarios: 200
+POST /api/v1/inventory/simulate: 200
+GET /docs: 200
+GET /openapi.json: 200
+CORS preflight: PASS
+
+INFO:     Started server process [1299]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:51991 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60666 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/stores HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/products?store_id=DEMO_STORE_1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/forecast?store_id=DEMO_STORE_1&item_id=DEMO_SKU_1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/models/comparison HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/explain/global HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/explain/local?store_id=DEMO_STORE_1&item_id=DEMO_SKU_1&date=2016-03-28 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /api/v1/inventory/scenarios HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "POST /api/v1/inventory/simulate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60672 - "OPTIONS /api/v1/inventory/simulate HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1299]

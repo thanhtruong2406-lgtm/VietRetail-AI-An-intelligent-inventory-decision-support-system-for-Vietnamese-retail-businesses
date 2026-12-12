@@ -1,0 +1,154 @@
+{
+  "research_release": "vietretail_research_v1_20261202",
+  "contract_version": "1.1.0-DRAFT",
+  "data_mode": "historical_replay",
+  "created_at_utc": "2026-12-11T07:36:31.736437+00:00",
+  "python_version": "3.12.5",
+  "pandas_version": "2.2.3",
+  "numpy_version": "2.1.3",
+  "lightgbm_version": "4.6.0",
+  "notebook_sha256": "013eafb8d83614b48e18fbd9e9cd6db5858a4e84c087b35c7074e6f46d495e29",
+  "origin": 1885,
+  "horizon": 28,
+  "start_date": "2016-03-28",
+  "end_date": "2016-04-24",
+  "models": [
+    "Mean28",
+    "LightGBM_B_Price"
+  ],
+  "feature_names": [
+    "lag_28",
+    "lag_35",
+    "lag_56",
+    "rolling_mean_7",
+    "rolling_mean_28",
+    "rolling_std_28",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "event_flag_1",
+    "event_flag_2",
+    "snap",
+    "item_id",
+    "dept_id",
+    "cat_id",
+    "store_id",
+    "state_id",
+    "price_lag_28",
+    "price_lag_56",
+    "price_change_28_56",
+    "price_lag_28_missing",
+    "price_lag_56_missing"
+  ],
+  "series_count": 30490,
+  "store_count": 10,
+  "forecast_rows_per_model": 853720,
+  "training_performed": false,
+  "inputs": {
+    "notebook": {
+      "path": "D:\\DoAnThucTe\\notebooks\\data_exploration.ipynb",
+      "sha256": "013eafb8d83614b48e18fbd9e9cd6db5858a4e84c087b35c7074e6f46d495e29",
+      "size_bytes": 1009945
+    },
+    "sales": {
+      "path": "D:\\DoAnThucTe\\Data\\raw\\m5-forecasting-accuracy\\sales_train_validation.csv",
+      "sha256": "f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724",
+      "size_bytes": 120007726
+    },
+    "calendar": {
+      "path": "D:\\DoAnThucTe\\Data\\raw\\m5-forecasting-accuracy\\calendar.csv",
+      "sha256": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+      "size_bytes": 103469
+    },
+    "prices": {
+      "path": "D:\\DoAnThucTe\\Data\\raw\\m5-forecasting-accuracy\\sell_prices.csv",
+      "sha256": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+      "size_bytes": 203395785
+    },
+    "booster": {
+      "path": "D:\\DoAnThucTe\\models\\lightgbm\\lightgbm_B_final_d1885.txt",
+      "sha256": "e7d4aa9af8d7e487995ecbb7cbf5d875a0147c014b5e7c3f4b28cee9557e66d9",
+      "size_bytes": 983493
+    },
+    "config": {
+      "path": "D:\\DoAnThucTe\\reports\\tables\\final_test_config_44.json",
+      "sha256": "3c12a101dad7e8fa2b3c58cfeaeab4c9bab5c3a88235dc04ed125adfc24aa6b2",
+      "size_bytes": 535
+    },
+    "final": {
+      "path": "D:\\DoAnThucTe\\reports\\tables\\final_test_44.csv",
+      "sha256": "4625aa8ddb0f4aac22e852f477af60f28d152be6280f10316a047f3ebf6a7ed7",
+      "size_bytes": 216
+    },
+    "by_store": {
+      "path": "D:\\DoAnThucTe\\reports\\tables\\final_test_by_store_44.csv",
+      "sha256": "7506237a75b083804263e618f4b5a33ec75ed29891b0dac2297910d1ca51b092",
+      "size_bytes": 1941
+    },
+    "shap_global": {
+      "path": "D:\\DoAnThucTe\\reports\\tables\\shap_global_45.csv",
+      "sha256": "5d7cf26a954492077a5558834a352fb35c04baf183b3e3224abd28f51f2ba665",
+      "size_bytes": 1167
+    },
+    "shap_local": {
+      "path": "D:\\DoAnThucTe\\reports\\tables\\shap_local_45.csv",
+      "sha256": "2517f7a07371b865bc2158ddefd4f8fb558e7fa1fcd80c14c735f2ebce21009f",
+      "size_bytes": 1283
+    },
+    "inventory": {
+      "path": "D:\\DoAnThucTe\\reports\\tables\\inventory_scenarios.csv",
+      "sha256": "99b946c797f7502e1188b96ba10188be7e1bbf425c4769dc0d892dc0d4e287b0",
+      "size_bytes": 2000
+    }
+  },
+  "artifacts": {
+    "catalog.parquet": {
+      "sha256": "d8aad2fb2140e9f277e8b5855b494989cd4e99125aaa768f4cdfb6ee90430c78",
+      "size_bytes": 15004
+    },
+    "comparison_all.json": {
+      "sha256": "d52e33d06b7925131545e43543bcddd94b475c069c5c9536003b5a0d0b6bc432",
+      "size_bytes": 280
+    },
+    "comparison_by_store.parquet": {
+      "sha256": "44b2d2e1858ec3f6ebd4191706419a7f21a1a107e277e9a82b4d761ea6e1f63e",
+      "size_bytes": 4591
+    },
+    "features_final_test.parquet": {
+      "sha256": "bd00415e99921c56e5ce35a34ab55e762067d41b22319c8c236c26077d294a5f",
+      "size_bytes": 3300543
+    },
+    "final_test_config_44.json": {
+      "sha256": "3c12a101dad7e8fa2b3c58cfeaeab4c9bab5c3a88235dc04ed125adfc24aa6b2",
+      "size_bytes": 535
+    },
+    "forecast_final_test.parquet": {
+      "sha256": "b4b0b98a72b399f6659d12d35747b7901b6065b6b494367bb9c1e7491e2095c9",
+      "size_bytes": 5476971
+    },
+    "inventory_inputs.parquet": {
+      "sha256": "f2101b5b8c003f3455527ea0e938e6f32dec9215cb8aabfe38d8c9887018b395",
+      "size_bytes": 33012
+    },
+    "inventory_reference.csv": {
+      "sha256": "99b946c797f7502e1188b96ba10188be7e1bbf425c4769dc0d892dc0d4e287b0",
+      "size_bytes": 2000
+    },
+    "models\\lightgbm_B_final_d1885.txt": {
+      "sha256": "e7d4aa9af8d7e487995ecbb7cbf5d875a0147c014b5e7c3f4b28cee9557e66d9",
+      "size_bytes": 983493
+    },
+    "shap_global.parquet": {
+      "sha256": "539d202c736cc50a8ecc86e2336fcf8c58bfa45dc23cae0d765ec06183d787d6",
+      "size_bytes": 2908
+    },
+    "shap_local_reference.csv": {
+      "sha256": "2517f7a07371b865bc2158ddefd4f8fb558e7fa1fcd80c14c735f2ebce21009f",
+      "size_bytes": 1283
+    },
+    "validation_report.json": {
+      "sha256": "b60efe72348f9471fb6cb96cd20f169df3fddb20d0533b1d0cfc7a2f5e5420a9",
+      "size_bytes": 712
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+    "baseline": "Mean28",
+    "challenger": "LightGBM_B_Price",
+    "origin": 1885,
+    "horizon": 28,
+    "train_window": 168,
+    "train_stride": 3,
+    "lightgbm_config": {
+        "objective": "regression",
+        "n_estimators": 180,
+        "learning_rate": 0.06,
+        "num_leaves": 31,
+        "min_child_samples": 80,
+        "reg_lambda": 1.0,
+        "random_state": 2026,
+        "n_jobs": 4,
+        "verbosity": -1
+    },
+    "lightgbm_version": "4.6.0",
+    "final_test_used_for_tuning": false
+}

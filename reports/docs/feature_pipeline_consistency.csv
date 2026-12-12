@@ -1,0 +1,15 @@
+﻿Đặc trưng,Số quan sát,Số sai lệch,Sai lệch tuyệt đối lớn nhất,Kết quả
+lag_28,600,0,0.0,PASS
+lag_35,600,0,0.0,PASS
+lag_56,600,0,0.0,PASS
+rolling_mean_7,600,0,1.6348702587265507e-06,PASS
+rolling_mean_28,600,0,8.174351293632753e-07,PASS
+rolling_std_28,600,0,1.4156771541706803e-06,PASS
+day_of_week,600,0,0.0,PASS
+month,600,0,0.0,PASS
+is_weekend,600,0,0.0,PASS
+event_flag_1,600,0,0.0,PASS
+event_flag_2,600,0,0.0,PASS
+snap,600,0,0.0,PASS
+price_lag_28,600,0,6.866455066756316e-07,PASS
+price_lag_28_missing,600,0,0.0,PASS
