@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/35696344/README.md)
 # VietRetail AI
 
 **Explainable Sales Forecasting & Inventory Decision Support**

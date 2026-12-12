@@ -1,4 +1,7 @@
-﻿# Python environments
+
+# =====================================
+# PYTHON
+# =====================================
 .venv/
 .venv-*/
 venv/
@@ -7,22 +10,34 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.ipynb_checkpoints/
 
-# Node.js
+# =====================================
+# NODE.JS
+# =====================================
 **/node_modules/
 **/dist/
 **/.vite/
 
-# Environment variables
+# =====================================
+# ENVIRONMENT VARIABLES
+# =====================================
 .env
 .env.*
 !.env.example
+!**/.env.example
 
-# Raw research datasets
-Data/raw/
+# =====================================
+# RAW DATASETS
+# =====================================
+/Data/
+/data/
 **/Data/raw/
+**/data/raw/
 
-# Logs and temporary files
+# =====================================
+# LOGS AND TEMPORARY FILES
+# =====================================
 *.log
 *.tmp
 .DS_Store
